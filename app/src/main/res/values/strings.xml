@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Scrollwise</string>
+    <string name="accessibility_service_label">Scrollwise reel counter</string>
+    <string name="accessibility_service_description">Scrollwise reads the on-screen structure (view IDs and accessibility labels) of supported apps to detect when you are watching short-form videos, and counts them. Raw screen content is never stored or uploaded; only anonymous counts and durations are kept on your device.</string>
+</resources>
